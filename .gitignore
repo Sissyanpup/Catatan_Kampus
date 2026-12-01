@@ -1,0 +1,73 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Laravel (pemrograman-web-2/web-jual-beli-kendaraan/backend & tugasklp/*)
+**/backend/.env
+**/backend/.env.*
+!**/backend/.env.example
+**/backend/.phpunit.result.cache
+**/backend/.phpunit.cache/
+**/backend/vendor/
+**/backend/node_modules/
+**/backend/public/storage
+**/backend/public/hot
+**/backend/public/build/
+**/backend/bootstrap/cache/*.php
+!**/backend/bootstrap/cache/.gitignore
+**/backend/storage/*.key
+**/backend/storage/app/public/vehicles/
+**/backend/storage/app/public/*/
+**/backend/storage/app/private/
+**/backend/storage/framework/cache/
+**/backend/storage/framework/sessions/
+**/backend/storage/framework/testing/
+**/backend/storage/framework/views/
+**/backend/storage/logs/
+**/backend/database/*.sqlite
+**/backend/database/*.sqlite-journal
+
+# Frontend (Vite/Next/dll)
+**/frontend/node_modules/
+**/frontend/dist/
+**/frontend/.next/
+**/frontend/build/
+**/frontend/.env
+**/frontend/.env.local
+**/frontend/next-env.d.ts
+**/frontend/tsconfig.tsbuildinfo
+**/frontend/.turbo/
+
+# Secrets umum
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Log
+*.log
+
+# Build & artefak
+dist/
+build/
+out/
